@@ -1,0 +1,462 @@
+/* Globális beállítások */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0d1117;
+    color: #c9d1d9;
+    display: flex;
+    line-height: 1.6;
+}
+
+/* Oldalsó Menü / Sidebar */
+.sidebar {
+    width: 280px;
+    height: 100vh;
+    background-color: #161b22;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2rem 1.5rem;
+    border-right: 1px solid #30363d;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 30px;
+    height: 30px;
+    background: linear-gradient(135deg, #39ff14, #ffdf00);
+    border-radius: 6px;
+    clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+}
+
+.logo-area h2 {
+    color: #f0f6fc;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin-top: -5rem;
+}
+
+.sidebar ul li {
+    margin-bottom: 0.8rem;
+}
+
+.sidebar ul li a {
+    color: #8b949e;
+    text-decoration: none;
+    font-size: 0.95rem;
+    display: block;
+    padding: 0.5rem 0.8rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+    color: #39ff14;
+    background-color: #21262d;
+    padding-left: 1.2rem;
+}
+
+.nav-footer {
+    font-size: 0.75rem;
+    color: #484f58;
+    border-top: 1px solid #30363d;
+    padding-top: 1rem;
+}
+
+/* Fő tartalom terület */
+.content {
+    margin-left: 280px;
+    width: calc(100% - 280px);
+    padding: 3rem 4rem;
+    max-width: 1200px;
+}
+
+.card {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 2.5rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+h1, h2, h3, h4 {
+    color: #f0f6fc;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #21262d;
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin: 1.5rem 0 1rem 0;
+    color: #58a6ff;
+}
+
+p {
+    margin-bottom: 1rem;
+    color: #c9d1d9;
+}
+
+/* Hero szakasz */
+.hero-section {
+    padding: 3rem 0 4rem 0;
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(57, 255, 20, 0.1);
+    color: #39ff14;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(57, 255, 20, 0.2);
+}
+
+.hero-section h1 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #8b949e;
+    margin-bottom: 2.5rem;
+}
+
+.meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.meta-item {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    padding: 1.2rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+blockquote {
+    border-left: 4px solid #39ff14;
+    background-color: #21262d;
+    padding: 1rem 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: 0 8px 8px 0;
+    font-style: italic;
+}
+
+/* Listák */
+ul, ol {
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+.teaor-list li {
+    list-style-type: none;
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.teaor-list li::before {
+    content: "⚡";
+    position: absolute;
+    left: 0;
+    color: #ffdf00;
+}
+
+/* Márkanév koncepció doboz */
+.logo-concept {
+    background: linear-gradient(145deg, #1f242c, #161b22);
+    border: 1px dashed #484f58;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-top: 1.5rem;
+}
+
+/* Organigram (Szervezeti ábra) utánzat */
+.org-chart-box {
+    text-align: center;
+    margin: 2rem 0;
+    background-color: #0d1117;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.chart-node {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.chart-node.main {
+    background-color: #21262d;
+    border: 1px solid #30363d;
+}
+
+.chart-node.leader {
+    background-color: rgba(88, 166, 255, 0.1);
+    border: 1px solid #58a6ff;
+    color: #58a6ff;
+}
+
+.chart-arrow {
+    margin: 0.5rem 0;
+    color: #8b949e;
+    font-size: 1.2rem;
+}
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.chart-subnode {
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    padding: 1rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+/* SWOT Mátrix */
+.swot-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.swot-item {
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #30363d;
+}
+
+.swot-item h4 {
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+}
+
+.swot-item.s { background-color: rgba(46, 160, 67, 0.05); border-color: #2ea043; }
+.swot-item.w { background-color: rgba(248, 81, 73, 0.05); border-color: #f85149; }
+.swot-item.o { background-color: rgba(88, 166, 255, 0.05); border-color: #58a6ff; }
+.swot-item.t { background-color: rgba(216, 103, 20, 0.05); border-color: #d86714; }
+
+/* 4P rács */
+.p4-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.p4-box {
+    background-color: #21262d;
+    padding: 1.2rem;
+    border-radius: 8px;
+    border-left: 3px solid #ffdf00;
+    font-size: 0.9rem;
+}
+
+/* Működési terv számozott lépések */
+.step-list {
+    list-style: none;
+    margin-left: 0;
+}
+
+.step-list li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 1rem;
+    background-color: #21262d;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+}
+
+.step-list li span {
+    background-color: #39ff14;
+    color: #0d1117;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* Pénzügyi Táblázat */
+.table-container {
+    overflow-x: auto;
+    margin: 1.5rem 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+th, td {
+    padding: 0.8rem 1.2rem;
+    border-bottom: 1px solid #30363d;
+}
+
+th {
+    background-color: #21262d;
+    color: #f0f6fc;
+}
+
+tr:hover {
+    background-color: rgba(255,255,255,0.02);
+}
+
+.highlight-row {
+    background-color: rgba(57, 255, 20, 0.05);
+    color: #39ff14;
+}
+
+.expense-row {
+    color: #f85149;
+}
+
+.result-row {
+    background-color: #21262d;
+    font-size: 1rem;
+}
+
+td.pos {
+    color: #2ea043;
+    font-weight: 600;
+}
+
+/* ROI Doboz */
+.roi-box {
+    background: linear-gradient(135deg, #161b22, #21262d);
+    border: 1px solid #39ff14;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-top: 1.5rem;
+}
+
+.formula {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    background-color: #0d1117;
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+/* Melléklet / Aláírások */
+.task-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.task-card {
+    background-color: #21262d;
+    padding: 1.2rem;
+    border-radius: 8px;
+    border: 1px solid #30363d;
+}
+
+.task-card h5 {
+    font-size: 1rem;
+    color: #58a6ff;
+    margin-bottom: 0.5rem;
+}
+
+.task-card p {
+    font-size: 0.85rem;
+    margin-bottom: 0;
+}
+
+.signatures {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem 2rem;
+    margin-top: 3rem;
+    padding-top: 2rem;
+}
+
+.sig-line {
+    border-top: 1px solid #8b949e;
+    text-align: center;
+    padding-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #8b949e;
+}
+
+/* Reszponzív dizájn kisebb képernyőkre */
+@media (max-width: 992px) {
+    body {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 1.5rem;
+    }
+    .sidebar ul {
+        margin-top: 1rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .sidebar ul li {
+        margin-bottom: 0;
+    }
+    .content {
+        margin-left: 0;
+        width: 100%;
+        padding: 1.5rem;
+    }
+    .swot-grid, .signatures {
+        grid-template-columns: 1fr;
+    }
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+}
